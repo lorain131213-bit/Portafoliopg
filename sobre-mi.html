@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mi - Portafolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet (reutilizando estilos globales) -->
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* Estilos específicos para esta página */
+        .sobre-mi-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .caja-info {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(5px);
+            border: 1px solid var(--line-color);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            position: relative;
+            box-shadow: 0 10px 30px var(--shadow-color);
+        }
+
+        /* Nodos decorativos de la caja */
+        .caja-info::before, .caja-info::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--white);
+            border: 2px solid var(--node-yellow);
+        }
+        .caja-info::before { top: -5px; left: -5px; }
+        .caja-info::after { bottom: -5px; right: -5px; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary-purple);
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 30px;
+            transition: transform 0.3s;
+        }
+        
+        .back-btn:hover {
+            transform: translateX(-5px);
+        }
+
+        .perfil-header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--line-color);
+            padding-bottom: 30px;
+        }
+
+        .perfil-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--white);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .perfil-text h1 {
+            font-family: var(--font-heading);
+            color: var(--primary-purple);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .perfil-text h2 {
+            color: var(--accent-pink);
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .contenido-texto p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--dark-purple);
+        }
+
+        .habilidades-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .tag {
+            background-color: var(--button-purple-light);
+            color: var(--primary-purple);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid var(--primary-purple);
+        }
+
+        @media (max-width: 600px) {
+            .perfil-header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sobre-mi-container">
+        
+        <a href="index.html" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i> Volver al inicio
+        </a>
+
+        <div class="caja-info">
+            <div class="perfil-header">
+                <!-- Puedes cambiar 'lora.png' por tu foto real -->
+                <img src="lora.png" alt="Mi foto de perfil" class="perfil-img">
+                <div class="perfil-text">
+                    <h1>¡Hola! Soy Lorain</h1>
+                    <h2>Diseñadora Estratégica & Creativa</h2>
+                </div>
+            </div>
+
+            <div class="contenido-texto">
+                <p>
+                    Soy Lorain Guerrero Gómez, tecnóloga en Control y Calidad de Alimentos y actualmente en formación en Desarrollo de Medios Gráficos Visuales en el SENA. Mi camino profesional ha sido una combinación entre lo técnico y lo creativo, lo que me ha permitido desarrollar una mirada analítica aplicada al diseño.
+                </p>
+                <p>
+                    Me apasiona construir marcas con identidad, donde cada elemento tenga intención y coherencia. He aprendido a desarrollar procesos de investigación, conceptualización y creación visual, aplicando metodologías que transforman ideas en propuestas claras y funcionales.
+                </p>
+                <p>
+                    Durante mi proceso formativo y experiencia, he trabajado en el desarrollo de piezas gráficas, identidad visual, contenido para redes y proyectos editoriales, fortaleciendo habilidades en composición, color y comunicación visual.
+                </p>
+                <p>
+                    Hoy, mi enfoque está en experimentar, aprender constantemente y crear soluciones visuales que conecten con las personas y aporten valor a cada proyecto.
+                </p>
+                
+                <h3 style="font-family: var(--font-heading); color: var(--primary-purple); margin-top: 40px; margin-bottom: 15px;">Habilidades & Enfoque</h3>
+                
+                <div class="habilidades-tags">
+                    <span class="tag">Branding</span>
+                    <span class="tag">Identidad Corporativa</span>
+                    <span class="tag">Diseño UI/UX</span>
+                    <span class="tag">Estrategia Visual</span>
+                    <span class="tag">Diseño Editorial</span>
+                    <span class="tag">Social Media</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-left-col">
+                <!-- Title Box with lines -->
+                <div class="box-title">
+                    <div class="line-top"></div>
+                    <div class="line-left"></div>
+                    <div class="line-right"></div>
+                    <div class="line-bottom-left"></div>
+                    <div class="line-bottom-right"></div>
+
+                    <span class="node n-tl"></span>
+                    <span class="node n-tr"></span>
+                    <span class="node n-ml"></span>
+                    <span class="node n-mr"></span>
+
+                    <h1 class="hero-title">Diseño estratégico en<br>constante</h1>
+                    <h2 class="hero-subtitle">experimentación</h2>
+                    <!-- New Sobre mi button -->
+                    <div style="margin-top: 15px; margin-bottom: 5px;">
+                        <a href="sobre-mi.html" class="btn btn-outline-white" style="border-width: 2px;">Sobre mi</a>
+                    </div>
+                </div>
+
+                <!-- Outer Wiring Grid (Absolute to hero-left-col) -->
+                <div class="wire-outer-v"></div>
+                <span class="node n-out-1"></span>
+                <div class="wire-h-1"></div>
+
+                <span class="node n-out-2"></span>
+                <div class="wire-h-2"></div>
+                <span class="node n-out-2-end"></span>
+
+                <span class="node n-out-3"></span>
+                <div class="wire-h-3"></div>
+
+                <p class="hero-desc">Bienvenido a mi laboratorio creativo,<br>donde cada marca se analiza,
+                    se<br>estructura y se transforma en<br>identidad</p>
+
+                <div class="hero-actions-joined">
+                    <a href="#" class="btn-left">Explorar proyecto</a>
+                    <a href="#" class="btn-right"><i class="fa-solid fa-flask"></i> Activar proyecto</a>
+                </div>
+
+                <div class="proceso-activo">
+                    <div class="pa-line"></div>
+                    <span class="node n-pa-left"></span>
+                    <span class="pa-text">Proceso activo</span>
+                    <span class="node n-pa-right"></span>
+                </div>
+            </div>
+
+            <div class="hero-avatar">
+                <img src="lora.png" alt="Mi ilustracion de perfil">
+            </div>
+        </header>
+
+        <!-- Phase 01: Investigation -->
+        <section class="investigation">
+            <!-- Top wire that wraps around Fase 01 -->
+            <div class="phase1-top-wire-container">
+                <div class="wire-p1-v1"></div>
+                <div class="wire-p1-h1"></div>
+                <span class="node p1-n1"></span>
+                <div class="wire-p1-curve"></div>
+            </div>
+
+            <div class="investigation-flow">
+                <div class="flow-step step-fase1">
+                    <span class="flow-pill" style="border-radius: 20px 0 0 20px; border-right: none;">Fase 01 -
+                        Investigación</span>
+                    <span class="node" style="left: -4px;"></span>
+                </div>
+
+                <div class="wire-flow1"></div>
+
+                <span class="node step-n2"></span>
+
+                <div class="flow-step step-proyecto">
+                    <span class="proyecto-text">Proyecto en<br>desarrollo</span>
+                </div>
+
+                <span class="node step-n3"></span>
+
+                <div class="wire-flow2"></div>
+
+                <span class="node step-n4"></span>
+
+                <div class="wire-flow3"></div>
+
+                <div class="flow-step lg-step">
+                    <i class="fa-solid fa-angle-right" style="color:var(--primary-purple); font-size:12px;"></i>
+                    <span>LG</span>
+                </div>
+
+                <div class="wire-flow-v"></div>
+            </div>
+
+            <!-- Dotted Line Section -->
+            <div class="dotted-section">
+                <div class="dotted-line"></div>
+                <span class="node d-n1"></span>
+                <div class="solid-line-d"></div>
+                <span class="node d-n2"></span>
+                <div class="solid-line-d2"></div>
+                <span class="node d-n3"></span>
+                <span class="metodo-lg">Método LG</span>
+                <div class="solid-line-d3"></div>
+            </div>
+
+            <!-- Categories Line Section -->
+            <div class="categories-section">
+                <div class="cat-line"></div>
+                <span class="node c-n1"></span>
+
+                <div class="cat-line-pink"></div>
+
+                <div class="categories">
+                    <button class="category-btn active-pink">
+                        <span class="node btn-n-l" style="border-color:var(--accent-pink);"></span>
+                        <i class="fa-solid fa-magnifying-glass"></i> Investigación
+                        <span class="node btn-n-r" style="border-color:var(--accent-pink);"></span>
+                    </button>
+                    <button class="category-btn">
+                        <span class="node btn-n-l"></span>
+                        <i class="fa-regular fa-lightbulb"></i> Estrategia
+                        <span class="node btn-n-r"></span>
+                    </button>
+                    <button class="category-btn">
+                        <span class="node btn-n-l"></span>
+                        <i class="fa-solid fa-pen-nib"></i> Diseño
+                        <span class="node btn-n-r"></span>
+                    </button>
+                    <button class="category-btn">
+                        <span class="node btn-n-l"></span>
+                        <i class="fa-solid fa-square-check"></i> Validación
+                    </button>
+                </div>
+            </div>
+
+            <!-- Version Line -->
+            <div class="version-section">
+                <div class="v-line-dot"></div>
+                <span class="v-text">Diseño en evolución constante <span style="color:#f1c40f;">●</span> V1.0</span>
+                <div class="v-line-dot-r"></div>
+            </div>
+
+            <div class="fase-badge-container">
+                <div class="badge-line"></div>
+                <span class="phase-badge phase-badge-lg">
+                    <span class="node b-n-l"></span>
+                    Fase 01 - Investigación
+                    <span class="node b-n-r"></span>
+                </span>
+            </div>
+        </section>
+
+        <!-- Portfolio Destacado -->
+        <section class="portfolio">
+            <div class="phase-title-container">
+                <span class="node" style="position:absolute; left:30%; top:50%; transform:translateY(-50%);"></span>
+                <h3 class="destacado-title">Portafolio Destacado</h3>
+                <span class="node" style="position:absolute; right:30%; top:50%; transform:translateY(-50%);"></span>
+            </div>
+
+            <div class="portfolio-wrapper">
+                <div class="portfolio-grid">
+                    <!-- Card 1 -->
+                    <div class="portfolio-card">
+                        <div class="card-header">
+                            <span class="card-number">Prototipo 01</span>
+                            <span class="card-category">Estudio de caso</span>
+                            <span class="node" style="position:absolute; top:-4px; left:20px;"></span>
+                            <span class="node" style="position:absolute; top:-4px; right:-20px;"></span>
+                        </div>
+                        <div class="card-image" style="background-color: transparent; border: none; padding: 0;">
+                            <!-- Reemplaza "tu-imagen-aqui.jpg" con el nombre de tu archivo -->
+                            <img src="identidad.png" alt="Marca Personal LG"
+                                style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px; border: 1px solid #eee;">
+                        </div>
+                        <div class="card-footer">
+                            <h4 class="card-title">Marca Personal LG</h4>
+                            <span style="color:var(--primary-purple); font-size:12px;">Branding</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="portfolio-card">
+                        <div class="card-header">
+                            <span class="card-number">Prototipo 02</span>
+                            <span class="card-category">Sistema Visual</span>
+                        </div>
+                        <div class="card-image" style="background-color: transparent; border: none; padding: 0;">
+                            <!-- Reemplaza "imagen-2.png" con el nombre de tu archivo -->
+                            <img src="redes.png" alt="Tejedoras de Mampujan"
+                                style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px; border: 1px solid #eee;">
+                        </div>
+                        <div class="card-footer">
+                            <h4 class="card-title">Catalogo creativo</h4>
+                            <span style="color:var(--primary-purple); font-size:12px;">Social Media</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="portfolio-card">
+                        <div class="card-header">
+                            <span class="card-number">Prototipo 03</span>
+                            <span class="card-category">Diseño Editorial</span>
+                        </div>
+                        <div class="card-image" style="background-color: transparent; border: none; padding: 0;">
+                            <!-- Reemplaza "imagen-3.png" con el nombre de tu archivo -->
+                            <img src="editorial.png" alt="Catalogo Creativo"
+                                style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px; border: 1px solid #eee;">
+                        </div>
+                        <div class="card-footer">
+                            <h4 class="card-title">Tejedoras de Mampujan</h4>
+                            <span style="color:var(--primary-purple); font-size:12px;">Diseño editorial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-all-container">
+                    <span class="node" style="position:absolute; left:-10px; top:50%;"></span>
+                    <a href="#" class="view-all-btn">Ver Todos<br>Los Proyectos</a>
+                    <span class="node" style="position:absolute; right:-10px; top:50%;"></span>
+                </div>
+            </div>
+
+            <div class="section-horizontal-line" style="margin-top: 40px;">
+                <span class="node" style="position:absolute; left:30%"></span>
+                <span
+                    style="background:var(--bg-color); padding:0 10px; position:absolute; left:50%; transform:translateX(-50%); color:var(--dark-purple); font-size:14px; font-weight:500;">Fase
+                    02 - Prototipos</span>
+                <span class="node" style="position:absolute; left:70%"></span>
+            </div>
+        </section>
+
+        <!-- CTA and Footer -->
+        <footer class="cta-section">
+            <h2 class="cta-title">¿Listo para experimentar con la identidad de tu<br>marca?</h2>
+
+            <div class="cta-button-container">
+                <span class="node" style="position:absolute; left:20%"></span>
+                <a href="#" class="btn btn-pink" style="padding: 12px 30px; border-radius: 25px; font-size:16px;">
+                    <i class="fa-solid fa-flask"></i> Activar Proyecto <i class="fa-solid fa-chevron-right"
+                        style="font-size:12px; margin-left:5px;"></i>
+                </a>
+                <span class="node" style="position:absolute; right:20%"></span>
+            </div>
+
+            <div class="social-links">
+                <span class="node" style="position:absolute; left:0; bottom:20px;"></span>
+                <!-- Reemplaza el número 1234567890 con tu número real, incluyendo el código de país (ej. 57 para Colombia) -->
+                <a href="https://wa.me/573143074503?text=Hola,%20me%20interesa%20tu%20trabajo" target="_blank"
+                    class="social-btn"><i class="fa-brands fa-whatsapp"></i> Whatsapp</a>
+                <a href="https://www.instagram.com/loraaaaa.08" target="_blank" class="social-btn"><i
+                        class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="mailto:lorain_08@hotmail.com?subject=Contacto%20desde%20Portafolio" class="social-btn"><i
+                        class="fa-regular fa-envelope"></i> Escribeme</a>
+                <span class="node" style="position:absolute; right:0; bottom:20px;"></span>
+            </div>
+
+            <div
+                style="height: 30px; background-color: var(--primary-purple); margin: 40px -20px -40px; border-radius: 0 0 10px 10px;">
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
